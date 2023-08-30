@@ -1,16 +1,7 @@
 # Reservations overview 
 
-![2023-08-30_09h59_12](https://github.com/BorisPST/TouristIT/assets/41819600/05be2ad3-8ad9-416c-b450-88b2f3639f66)
-The reservations are shown based on the selected year.
-
----
-
-![2023-08-30_09h59_24](https://github.com/BorisPST/TouristIT/assets/41819600/81d6f958-f397-421a-b47d-c024357c7b6c)
-This year can be changed via the dropdown.
-
----
-
 ![2023-08-30_09h58_57](https://github.com/BorisPST/TouristIT/assets/41819600/b3c54b03-271a-429c-8226-524ad11bee2e)
+The reservations are shown based on the selected year. This year can be changed via a dropdown.
 
 ---
 
